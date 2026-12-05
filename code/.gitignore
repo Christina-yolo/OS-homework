@@ -1,0 +1,22 @@
+# Build output
+obj/
+bin/
+build/
+*.o
+*.d
+*.asm
+*.sym
+*.out
+ucore.img
+kernel
+
+# Editor / tool artifacts
+cscope*
+tags
+.gdb_history
+__pycache__/
+*.pyc
+
+# OS artifacts
+.DS_Store
+Thumbs.db
