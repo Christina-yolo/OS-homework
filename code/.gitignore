@@ -1,0 +1,12 @@
+# build outputs
+obj/
+bin/
+*.o
+*.d
+*.img
+*.asm
+*.sym
+*.out
+
+# local editor / gdb
+.gdb.in

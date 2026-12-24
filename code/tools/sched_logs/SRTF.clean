@@ -1,0 +1,88 @@
+
+OpenSBI v0.4 (Jul  2 2019 11:53:53)
+   ____                    _____ ____ _____
+  / __ \                  / ____|  _ \_   _|
+ | |  | |_ __   ___ _ __ | (___ | |_) || |
+ | |  | | '_ \ / _ \ '_ \ \___ \|  _ < | |
+ | |__| | |_) |  __/ | | |____) | |_) || |_
+  \____/| .__/ \___|_| |_|_____/|____/_____|
+        | |
+        |_|
+
+Platform Name          : QEMU Virt Machine
+Platform HART Features : RV64ACDFIMSU
+Platform Max HARTs     : 8
+Current Hart           : 0
+Firmware Base          : 0x80000000
+Firmware Size          : 112 KB
+Runtime SBI Version    : 0.1
+
+PMP0: 0x0000000080000000-0x000000008001ffff (A)
+PMP1: 0x0000000000000000-0xffffffffffffffff (A,R,W,X)
+(THU.CST) os is loading ...
+
+Special kernel symbols:
+  entry  0xc020004a (virtual)
+  etext  0xc020643e (virtual)
+  edata  0xc02d5488 (virtual)
+  end    0xc02d99f8 (virtual)
+Kernel executable memory footprint: 871KB
+DTB Init
+HartID: 0
+DTB Address: 0x82200000
+Physical Memory from DTB:
+  Base: 0x0000000080000000
+  Size: 0x0000000008000000 (128 MB)
+  End:  0x0000000087ffffff
+DTB init completed
+memory management: default_pmm_manager
+Physical memory: [0x0000000080000000, 0x0000000088000000), npage = 557056, nbase = 524288
+Page descriptors: 0xffffffffc02da000, 32768 pages (2097152 bytes)
+Free pages registered: 31526
+check_alloc_page() succeeded!
+check_pgdir() succeeded!
+check_boot_pgdir() succeeded!
+use SLOB allocator
+kmalloc_init() succeeded!
+check_vma_struct() succeeded!
+check_vmm() succeeded.
+sched class: SRTF
+++ setup timer interrupts
+kernel_execve: pid = 2, name = "schedbench".
+schedbench start
+RESULT scenario=equal_cpu completed=4 total_ticks=52 busy_ticks=52 context_switches=8 wait_sum=81 turnaround_sum=132 response_sum=81 cpu_sum=51 cpu_sq_sum=651 cpu_min=12 cpu_max=13 low_turnaround_ms=0
+
+RESULT scenario=long_short completed=4 total_ticks=63 busy_ticks=63 context_switches=7 wait_sum=58 turnaround_sum=121 response_sum=58 cpu_sum=63 cpu_sq_sum=1265 cpu_min=6 cpu_max=27 low_turnaround_ms=0
+RESULT scenario=arrival_times completed=3 total_ticks=40 busy_ticks=40 context_switches=5 wait_sum=39 turnaround_sum=69 response_sum=39 cpu_sum=30 cpu_sq_sum=318 cpu_min=7 cpu_max=13 low_turnaround_ms=0
+set priority to 1
+set priority to 2
+set priority to 3
+set priority to 4
+set priority to 5
+set priority to 1
+set priority to 1
+set priority to 2
+
+set priority to 3
+set priority to 4
+set priority to 5
+RESULT scenario=priority completed=5 total_ticks=70 busy_ticks=70 context_switches=6 wait_sum=142 turnaround_sum=211 response_sum=142 cpu_sum=69 cpu_sq_sum=955 cpu_min=13 cpu_max=15 low_turnaround_ms=0
+
+RESULT scenario=mixed_io completed=3 total_ticks=72 busy_ticks=72 context_switches=6 wait_sum=49 turnaround_sum=121 response_sum=49 cpu_sum=72 cpu_sq_sum=2114 cpu_min=8 cpu_max=33 low_turnaround_ms=0
+set priority to 1
+set priority to 5
+set priority to 5
+set priority to 5
+set priority to 1
+set priority to 5
+set priority to 5
+set priority to 5
+set priority to 1
+
+RESULT scenario=starvation completed=4 total_ticks=95 busy_ticks=95 context_switches=6 wait_sum=81 turnaround_sum=175 response_sum=81 cpu_sum=94 cpu_sq_sum=3532 cpu_min=13 cpu_max=55 low_turnaround_ms=950
+schedbench done
+all user-mode processes have quit.
+init check memory pass.
+kernel panic at kern/process/proc.c:854:
+    do_exit: initproc should never exit.
+

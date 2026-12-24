@@ -1,0 +1,26 @@
+{
+    "configurations": [
+        {
+            "name": "ucore Lab6 RV64",
+            "compilerPath": "${workspaceFolder}/../../riscv64-unknown-elf-toolchain-10.2.0-2020.12.8-x86_64-linux-ubuntu14/bin/riscv64-unknown-elf-gcc",
+            "compilerArgs": ["-nostdinc", "-fno-builtin", "-mcmodel=medany"],
+            "cStandard": "gnu99",
+            "defines": ["__riscv_xlen=64"],
+            "includePath": [
+                "${workspaceFolder}/kern/schedule",
+                "${workspaceFolder}/libs",
+                "${workspaceFolder}/kern/debug",
+                "${workspaceFolder}/kern/driver",
+                "${workspaceFolder}/kern/trap",
+                "${workspaceFolder}/kern/mm",
+                "${workspaceFolder}/kern/libs",
+                "${workspaceFolder}/kern/sync",
+                "${workspaceFolder}/kern/fs",
+                "${workspaceFolder}/kern/process",
+                "${workspaceFolder}/kern/syscall",
+                "${workspaceFolder}/user/libs"
+            ]
+        }
+    ],
+    "version": 4
+}
