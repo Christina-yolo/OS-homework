@@ -116,7 +116,7 @@ void interrupt_handler(struct trapframe *tf)
         case IRQ_S_TIMER:
             clock_set_next_event();
             ticks++;
-            //lab6 function1-2 2510725 update interrupt_handler
+            //lab6 function1-2 2510820 update interrupt_handler
             // Hand the tick to the current scheduling class instead of
             // implementing time-slice logic or process switching here.
             if (current != NULL)

@@ -149,7 +149,7 @@ alloc_proc(void)
         // 初始化后该节点可以安全地插入 hash_list
         list_init(&(proc->hash_link));
 
-        //lab6 function1-1 2510725 update alloc_proc
+        //lab6 function1-1 2510820 update alloc_proc
         // Initialize the scheduler fields added in lab6: rq/run_link/time_slice
         // are used by the run queue; the skew heap node and stride/priority are
         // used by the Stride scheduler.
